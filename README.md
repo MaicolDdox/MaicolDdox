@@ -99,7 +99,6 @@ final class MaicolDdox extends Developer
 
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MaicolDdox&theme=github_dark" alt="Estadísticas de GitHub" />
 <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MaicolDdox&theme=github_dark" alt="Lenguajes por repositorio" />
-<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=MaicolDdox&theme=github_dark" alt="Lenguajes por commit" />
 
 <img src="https://streak-stats.demolab.com?user=MaicolDdox&hide_border=true&background=0D1117&ring=FF2D20&fire=FF2D20&currStreakLabel=61DAFB&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&locale=es" alt="Racha de contribuciones" />
 
